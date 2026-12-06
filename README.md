@@ -5,6 +5,12 @@
 
 ---
 
+## 🎥 Video Hướng Dẫn Sử Dụng & Demo
+
+- **Google Drive (Video hướng dẫn sử dụng mã nguồn & demo):** [Xem video tại đây](https://drive.google.com/drive/folders/1L_nhF-O-6rd3ty9a_WV0V5BWUE8ieoh2?usp=sharing)
+
+---
+
 ## 🏗️ Kiến Trúc Hệ Thống
 
 ```
